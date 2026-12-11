@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karanfeel Labs – Feel the difference</title>
+<meta name="description" content="Karanfeel Labs, gündelik hayatı kolaylaştıran mobil uygulamalar tasarlayan ve geliştiren bağımsız bir stüdyo. İlk uygulamamız: Milavi.">
+<meta property="og:title" content="Karanfeel Labs">
+<meta property="og:description" content="Gündelik hayatı kolaylaştıran, özenle tasarlanmış mobil uygulamalar.">
+<meta property="og:image" content="https://karanfeel.com/logo.jpg">
+<link rel="icon" href="/mark.png">
+<link rel="apple-touch-icon" href="/mark.png">
+<style>
+:root {
+  --bg: #F8EEE4;
+  --bg2: #F2E2D7;
+  --card: #FFF9F5;
+  --ink: #1F1A18;
+  --muted: #6E625D;
+  --rose: #B07A72;
+  --rose-dark: #8E5A53;
+  --line: #E4D2C6;
+  --serif: "Didot", "Bodoni 72", "Bodoni MT", "Playfair Display", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.caps { font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: var(--muted); }
+
+/* Üst çubuk */
+header { position: sticky; top: 0; z-index: 10; background: rgba(248, 238, 228, .86); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid transparent; transition: border-color .2s; }
+header.scrolled { border-bottom-color: var(--line); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--serif); font-size: 20px; letter-spacing: .18em; }
+.brand img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+nav { display: flex; align-items: center; gap: 26px; }
+nav a { text-decoration: none; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+nav a:hover { color: var(--ink); }
+.lang { border: 1px solid var(--ink); background: none; color: var(--ink); font: 600 12px/1 var(--sans); letter-spacing: .12em; padding: 8px 12px; border-radius: 999px; cursor: pointer; }
+@media (max-width: 720px) { nav a { display: none; } }
+
+/* Giriş */
+.hero { text-align: center; padding: 48px 0 72px; }
+.hero .logo { width: min(620px, 100%); height: auto; margin: -10px auto 0; }
+.hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 4vw, 44px); line-height: 1.2; margin: 18px auto 16px; max-width: 760px; }
+.hero h1 em { font-style: italic; color: var(--rose-dark); }
+.hero p { color: var(--muted); max-width: 620px; margin: 0 auto 30px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; background: var(--ink); color: var(--bg); padding: 14px 26px; border-radius: 999px; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; transition: transform .15s, background .15s; }
+.btn:hover { transform: translateY(-2px); background: var(--rose-dark); }
+.btn.ghost { background: none; color: var(--ink); border: 1px solid var(--ink); }
+.btn.ghost:hover { background: var(--ink); color: var(--bg); }
+.btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+section { padding: 80px 0; }
+.sec-head { text-align: center; max-width: 680px; margin: 0 auto 44px; }
+.sec-head h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.2; margin: 12px 0 14px; }
+.sec-head p { color: var(--muted); margin: 0; }
+.rule { display: flex; align-items: center; gap: 16px; justify-content: center; }
+.rule::before, .rule::after { content: ""; width: 54px; height: 1px; background: var(--ink); opacity: .6; }
+
+/* Ne yapıyoruz */
+.about { background: var(--bg2); }
+.pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.pillar { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 26px 22px; }
+.pillar .ic { font-size: 26px; }
+.pillar h3 { font-family: var(--serif); font-weight: 400; font-size: 22px; margin: 12px 0 8px; }
+.pillar p { color: var(--muted); font-size: 15px; margin: 0; }
+@media (max-width: 900px) { .pillars { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .pillars { grid-template-columns: 1fr; } }
+
+/* Uygulamalar */
+.app { display: grid; grid-template-columns: 1.1fr 1fr; gap: 0; background: var(--card); border: 1px solid var(--line); border-radius: 32px; overflow: hidden; box-shadow: 0 30px 60px -40px rgba(80, 40, 30, .35); }
+.app .info { padding: 44px 44px 40px; }
+.app .head { display: flex; align-items: center; gap: 16px; }
+.app .head img { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 10px 24px rgba(154, 77, 106, .22); }
+.app .head h3 { font-family: var(--serif); font-weight: 400; font-size: 34px; margin: 0; line-height: 1.1; }
+.app .head span { color: var(--muted); font-size: 14px; }
+.app .info > p { color: var(--muted); margin: 22px 0 18px; }
+.app ul { list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 8px; }
+.app li { display: flex; gap: 10px; align-items: baseline; }
+.app li::before { content: "✿"; color: var(--rose); font-size: 13px; }
+.app .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.app .tags span { font-size: 12px; letter-spacing: .08em; padding: 6px 12px; border-radius: 999px; background: #FFE3E4; color: #9A4D6A; }
+.app .visual { background: linear-gradient(150deg, #FFE3E4, #FFF8F5 55%, #DDF0F3); display: grid; place-items: center; padding: 40px 24px; position: relative; }
+.mini-phone { width: 230px; background: #2A2426; border-radius: 36px; padding: 9px; box-shadow: 0 30px 50px -20px rgba(80, 40, 50, .45); }
+.mini-phone .scr { background: #FFF8F5; border-radius: 28px; padding: 18px 12px 14px; font-size: 11px; color: #3B2F33; }
+.mini-phone .t { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.mini-phone .t i { width: 28px; height: 28px; border-radius: 9px; background: #FFE3E4; display: grid; place-items: center; font-style: normal; font-size: 15px; }
+.mini-phone .t b { font-size: 14px; display: block; }
+.mini-phone .t small { color: #8A7A80; }
+.mini-phone .c { background: #fff; border-radius: 14px; padding: 9px 10px; margin-bottom: 8px; box-shadow: 0 1px 0 #F3E6E1; }
+.mini-phone .r { display: flex; align-items: center; gap: 8px; padding: 4px 0; }
+.mini-phone .r em { width: 24px; height: 24px; border-radius: 8px; background: #DDF0F3; display: grid; place-items: center; font-style: normal; font-size: 13px; }
+.mini-phone .r em.p { background: #FFE3E4; }
+.mini-phone .r span { flex: 1; font-weight: 600; }
+.mini-phone .r small { color: #8A7A80; font-weight: 400; display: block; }
+.mini-phone .ok { color: #fff; background: #8AC6D1; width: 18px; height: 18px; border-radius: 50%; display: grid; place-items: center; font-size: 10px; }
+.mini-phone .late { font-size: 9px; font-weight: 700; color: #C0505F; background: #FFE3E4; padding: 3px 7px; border-radius: 99px; }
+.mini-phone .k { font-size: 9px; letter-spacing: .12em; color: #9A4D6A; font-weight: 800; }
+.mini-phone .big { font-size: 13px; font-weight: 800; margin: 2px 0 6px; }
+.mini-phone .bar { height: 6px; border-radius: 9px; background: #F3E6E1; overflow: hidden; }
+.mini-phone .bar i { display: block; width: 66%; height: 100%; background: #FFB6B9; }
+.bubble { position: absolute; background: #fff; border-radius: 16px; padding: 9px 13px; font-size: 13px; font-weight: 600; box-shadow: 0 14px 30px -14px rgba(80, 40, 50, .35); }
+.bubble.a { top: 34px; left: 22px; }
+.bubble.b { bottom: 40px; right: 20px; }
+@media (max-width: 860px) { .app { grid-template-columns: 1fr; } .app .info { padding: 32px 26px; } .bubble.a { left: 12px; } }
+
+.soon { margin-top: 22px; border: 1px dashed var(--rose); border-radius: 26px; padding: 30px; text-align: center; }
+.soon h3 { font-family: var(--serif); font-weight: 400; font-size: 26px; margin: 8px 0 6px; }
+.soon p { color: var(--muted); margin: 0; }
+
+/* İletişim */
+.contact { text-align: center; }
+.contact .mail { font-family: var(--serif); font-size: clamp(24px, 3.4vw, 36px); text-decoration: none; border-bottom: 1px solid var(--rose); }
+footer { border-top: 1px solid var(--line); padding: 32px 0 44px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
+footer nav { gap: 18px; }
+footer nav a { font-size: 12px; }
+
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/mark.png" alt="">KARANFEEL</a>
+    <nav>
+      <a href="#biz" data-en="About">Biz</a>
+      <a href="#uygulamalar" data-en="Apps">Uygulamalar</a>
+      <a href="#iletisim" data-en="Contact">İletişim</a>
+      <button class="lang" id="lang" type="button" aria-label="Language">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <img class="logo" src="/logo.jpg" alt="Karanfeel – Feel the difference" width="900" height="600">
+    <h1 data-en-html="We make apps that make <em>everyday life</em> a little easier">Gündelik hayatı biraz daha <em>kolay ve güzel</em> yapan uygulamalar üretiyoruz</h1>
+    <p data-en="Karanfeel Labs is an independent studio that designs and builds mobile apps. We put care into every detail, respect your privacy and make our apps speak your language.">Karanfeel Labs, mobil uygulamalar tasarlayan ve geliştiren bağımsız bir stüdyo. Her ayrıntıya özen gösteriyor, gizliliğine saygı duyuyor ve uygulamalarımızı senin dilinde konuşturuyoruz.</p>
+    <div class="btns">
+      <a class="btn" href="#uygulamalar" data-en="Our apps">Uygulamalarımız</a>
+      <a class="btn ghost" href="https://milaviapp.com" data-en="Meet Milavi">Milavi’yi tanı</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="biz">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="caps rule" data-en="What we do">Ne yapıyoruz</div>
+      <h2 data-en="Small studio, carefully made apps">Küçük stüdyo, özenle yapılmış uygulamalar</h2>
+      <p data-en="From the first sketch to the store listing, we do it all ourselves: design, development, translation and support.">İlk eskizden mağaza sayfasına kadar her şeyi kendimiz yapıyoruz: tasarım, geliştirme, çeviri ve destek.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal"><div class="ic">📱</div><h3 data-en="Mobile apps">Mobil uygulamalar</h3><p data-en="Native-feeling apps for iPhone and Android, built from a single codebase.">Tek kod tabanından iPhone ve Android için doğal hissettiren uygulamalar.</p></div>
+      <div class="pillar reveal"><div class="ic">🌸</div><h3 data-en="Thoughtful design">Özenli tasarım</h3><p data-en="Soft colors, clear screens and small touches that make an app pleasant to use every day.">Yumuşak renkler, sade ekranlar ve her gün kullanmayı keyifli kılan küçük dokunuşlar.</p></div>
+      <div class="pillar reveal"><div class="ic">🔒</div><h3 data-en="Privacy first">Önce gizlilik</h3><p data-en="No ads, no tracking tools, and we never sell your data.">Reklam yok, takip aracı yok; verilerini asla satmayız.</p></div>
+      <div class="pillar reveal"><div class="ic">🌍</div><h3 data-en="For everyone">Herkes için</h3><p data-en="Our apps launch in many languages, right-to-left ones included.">Uygulamalarımız sağdan sola yazılanlar dahil pek çok dilde yayınlanır.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="uygulamalar">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="caps rule" data-en="Our apps">Uygulamalarımız</div>
+      <h2 data-en="Made by Karanfeel">Karanfeel imzalı</h2>
+    </div>
+
+    <div class="app reveal">
+      <div class="info">
+        <div class="head">
+          <img src="https://milaviapp.com/icon.png" alt="Milavi">
+          <div><h3>Milavi</h3><span data-en="Pet care & health · iOS and Android">Evcil dost bakımı ve sağlığı · iOS ve Android</span></div>
+        </div>
+        <p data-en="Our first app. Milavi keeps your pet’s vaccines, medicines, weight and daily routines in one place, reminds you on time and lets the whole family share the care.">İlk uygulamamız. Milavi, dostunun aşılarını, ilaçlarını, kilosunu ve günlük rutinlerini tek yerde tutar, zamanında hatırlatır ve bakımı bütün aileyle paylaştırır.</p>
+        <ul>
+          <li data-en="Vaccine and medicine reminders, synced to your calendar">Takvime eşitlenen aşı ve ilaç hatırlatmaları</li>
+          <li data-en="Care shared with family and pet sitters">Aile ve bakıcıyla ortak bakım</li>
+          <li data-en="QR tag and lost-pet alerts">QR künye ve kayıp ilanı</li>
+          <li data-en="Fully customizable themes and fonts">Tamamen özelleştirilebilir tema ve yazı tipleri</li>
+        </ul>
+        <div class="tags">
+          <span data-en="12 kinds of pets">12 hayvan türü</span>
+          <span data-en="24 languages">24 dil</span>
+          <span data-en="No ads">Reklam yok</span>
+        </div>
+        <a class="btn" style="text-transform:none;letter-spacing:.04em" href="https://milaviapp.com"><span data-en="Visit milaviapp.com">milaviapp.com’u ziyaret et</span> →</a>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="bubble a">💉 <span data-en="Vaccine in 3 days">Aşıya 3 gün</span></div>
+        <div class="bubble b">✅ <span data-en="Ayşe fed Pamuk">Ayşe mamayı verdi</span></div>
+        <div class="mini-phone"><div class="scr">
+          <div class="t"><i>🐾</i><div><b data-en="Care">Bakım</b><small data-en="Today">Bugün</small></div></div>
+          <div class="c"><div class="k" data-en="TODAY">BUGÜN</div><div class="big" data-en="2 care tasks left">2 bakım kaldı</div><div class="bar"><i></i></div></div>
+          <div class="c"><div class="r"><em class="p">💉</em><span data-en-html="Combo vaccine<small>Was due 2 days ago</small>">Karma aşı<small>2 gün önceydi</small></span><b class="late" data-en="Overdue">Gecikti</b></div></div>
+          <div class="c">
+            <div class="r"><em>🍽️</em><span data-en-html="Morning food<small>08:10 · Ayşe</small>">Sabah maması<small>08:10 · Ayşe</small></span><b class="ok">✓</b></div>
+            <div class="r"><em>💧</em><span data-en-html="Fresh water<small>08:12 · You</small>">Taze su<small>08:12 · Sen</small></span><b class="ok">✓</b></div>
+            <div class="r"><em class="p">🪮</em><span data-en-html="Brushing<small>Every 2 days</small>">Tüy tarama<small>2 günde bir</small></span><b class="ok">✓</b></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="soon reveal">
+      <div class="caps" data-en="In the works">Yolda</div>
+      <h3 data-en="More apps are on the way">Yeni uygulamalar yolda</h3>
+      <p data-en="We’re working on new ideas. Follow this page to hear about them first.">Yeni fikirler üzerinde çalışıyoruz. İlk sen duymak için bu sayfayı takipte kal.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="iletisim">
+  <div class="wrap reveal">
+    <div class="caps rule" data-en="Contact">İletişim</div>
+    <h2 class="sec-head" style="margin:14px auto 18px;font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.4vw,40px)" data-en="Say hello">Merhaba de</h2>
+    <a class="mail" href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a>
+    <p style="color:var(--muted);margin-top:16px" data-en-html="For Milavi support: <a href='mailto:merhaba@milaviapp.com'>merhaba@milaviapp.com</a>">Milavi desteği için: <a href="mailto:merhaba@milaviapp.com">merhaba@milaviapp.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Karanfeel Labs · <span class="caps" style="letter-spacing:.24em">Feel the difference</span></span>
+    <nav>
+      <a href="https://milaviapp.com">Milavi</a>
+      <a href="https://milaviapp.com/privacy/" data-en="Milavi privacy">Milavi gizlilik</a>
+      <a href="https://milaviapp.com/terms/" data-en="Milavi terms">Milavi koşullar</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+let lang = (new URLSearchParams(location.search).get('lang') || navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+document.querySelectorAll('[data-en],[data-en-html]').forEach((el) => { el.dataset.tr = el.innerHTML; });
+function apply() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-tr]').forEach((el) => {
+    if (lang === 'tr') el.innerHTML = el.dataset.tr;
+    else if (el.dataset.enHtml != null) el.innerHTML = el.dataset.enHtml;
+    else el.textContent = el.dataset.en;
+  });
+  document.getElementById('lang').textContent = lang === 'tr' ? 'EN' : 'TR';
+}
+document.getElementById('lang').addEventListener('click', () => { lang = lang === 'tr' ? 'en' : 'tr'; apply(); });
+apply();
+
+const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+  entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 }) : null;
+document.querySelectorAll('.reveal').forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
+const bar = document.getElementById('top');
+addEventListener('scroll', () => bar.classList.toggle('scrolled', scrollY > 8), { passive: true });
+</script>
+</body>
+</html>

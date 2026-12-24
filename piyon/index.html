@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piyon: 2 Kişilik Macera</title>
+<meta name="description" content="İki kişilik ortak macera oyunu. Biri haritayı görür, öbürü labirentte koşar. iPhone ve Android.">
+<meta property="og:title" content="Piyon: 2 Kişilik Macera"><meta property="og:description" content="İki kişilik ortak macera oyunu. Biri haritayı görür, öbürü labirentte koşar. iPhone ve Android."><meta property="og:image" content="https://karanfeel.com/piyon/img/kasif.jpg">
+<link rel="icon" href="/piyon/simge.png"><link rel="apple-touch-icon" href="/piyon/simge.png">
+<link rel="stylesheet" href="/piyon/stil.css">
+</head>
+<body>
+<header><div class="w"><a href="/">Karanfeel</a><button id="dil" type="button">English</button></div></header>
+<main>
+<div class="giris w">
+  <h1 data-en="Two Pawns">Piyon</h1>
+  <p data-en="A co-op adventure for two players. One of you sees the map, the other runs the maze.">İki kişilik ortak macera. Biriniz haritayı görür, öbürünüz labirentte koşar.</p>
+  <span class="etiket" data-en="Coming soon to iPhone and Android">Yakında iPhone ve Android'de</span>
+  <div class="ikili">
+    <div class="rol h"><img src="img/haritaci.jpg" width="1280" height="720" alt="Haritacının ekranı: tahta yukarıdan görünüyor"><h2 data-en="Mapmaker">Haritacı</h2><p data-en="You see the whole board from above. You move the pieces and mark the safe squares, but you cannot walk.">Bütün tahtayı yukarıdan görürsün. Parçaları oynatır, güvenli kareleri işaretlersin ama yürüyemezsin.</p></div>
+    <div class="rol k"><img src="img/kasif.jpg" width="1280" height="720" alt="Kâşifin ekranı: piyon tahtanın üstünde, önünde ışıklı işaret var"><h2 data-en="Explorer">Kâşif</h2><p data-en="You are the pawn. You run and jump but only see what is ahead. The spikes are invisible to you.">Piyon sensin. Koşar ve zıplarsın ama yalnızca önünü görürsün. Dikenler sana görünmez.</p></div>
+  </div>
+</div>
+<section><div class="w">
+  <h2 data-en="Talk, or you both lose">Konuşmadan çıkış yok</h2>
+  <ul class="liste">
+    <li><b data-en="Play from anywhere">Uzaktan oynanır</b><span data-en="Create a room and send your friend the code.">Oda kur, kodu arkadaşına gönder.</span></li>
+    <li><b data-en="iPhone with Android">iPhone ile Android birlikte</b><span data-en="It does not matter which phone each of you has.">Hanginizde hangi telefon olduğu fark etmez.</span></li>
+    <li><b data-en="6 worlds, 30 chapters">6 dünya, 30 bölüm</b><span data-en="Cardboard town, pirate map, dungeon, space base, cake race and Zarkan's own board.">Karton kasaba, korsan haritası, zindan, uzay üssü, pasta yarışı ve Zarkan'ın tahtası.</span></li>
+    <li><b data-en="Try it on one phone">Tek telefonda dene</b><span data-en="No friend around? Switch between both roles yourself.">Yanında kimse yoksa iki role de sen geç.</span></li>
+  </ul>
+  <div class="dunya"><img src="img/zindan.jpg" width="1280" height="720" loading="lazy" alt="Karanlık zindan"><img src="img/uzay.jpg" width="1280" height="720" loading="lazy" alt="Uzay üssü"><img src="img/pasta.jpg" width="1280" height="720" loading="lazy" alt="Pasta yarışı"></div>
+</div></section>
+<section class="koyu"><div class="w">
+  <h2 data-en="Trapped by Master Zarkan">Usta Zarkan'ın kutusu</h2>
+  <p data-en="Defne and Ozan buy an old board game at a flea market. The lid says nobody has ever finished it. The story continues between chapters as a comic.">Defne ile Ozan bit pazarından eski bir kutu oyunu alır. Üstünde "Kimse bitiremedi" yazar. Hikâye bölümlerin arasında çizgi roman olarak sürer.</p>
+  <img src="img/cizgi.jpg" width="1280" height="720" loading="lazy" alt="Oyundaki çizgi romanın ilk sayfası">
+</div></section>
+<section class="fiyat"><div class="w">
+  <h2 data-en="First 6 chapters are free">İlk 6 bölüm ücretsiz</h2>
+  <div><p data-en="A one-time purchase unlocks the other 24. No ads, no subscription.">Kalan 24 bölüm tek seferlik satın alımla açılır. Reklam yok, abonelik yok.</p><p data-en="Only one of you needs to buy: if the room's host owns the full game, the friend plays along for free.">Birinizin alması yeter: odayı kuran tam oyuna sahipse arkadaşı ücretsiz oynar.</p><p data-en="The game's text is in Turkish for now.">Oyunun dili Türkçe.</p></div>
+</div></section>
+</main>
+<footer><div class="w"><span>© 2026 Karanfeel Labs</span><a href="/piyon/gizlilik/" data-en="Privacy">Gizlilik</a><a href="/piyon/kosullar/" data-en="Terms">Koşullar</a><a href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a></div></footer>
+<script>
+let dil = (new URLSearchParams(location.search).get('lang') || navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+const ler = document.querySelectorAll('[data-en]'); ler.forEach(e => e.dataset.tr = e.textContent);
+function yaz() { document.documentElement.lang = dil; ler.forEach(e => e.textContent = e.dataset[dil]); document.getElementById('dil').textContent = dil === 'tr' ? 'English' : 'Türkçe'; document.title = dil === 'tr' ? 'Piyon: 2 Kişilik Macera' : 'Two Pawns: 2 Player Co-op'; }
+document.getElementById('dil').onclick = () => { dil = dil === 'tr' ? 'en' : 'tr'; yaz(); }; yaz();
+</script>
+</body>
+</html>

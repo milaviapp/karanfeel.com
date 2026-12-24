@@ -56,7 +56,7 @@ footer{border-top:4px solid var(--ink);padding:28px 0 44px;font-size:16px}footer
 <p data-en="The first 2 of 10 chapters are free. A single purchase unlocks the rest. No subscription, no ads, no account. Turkish and English.">10 bölümün ilk 2’si ücretsiz. Kalanını tek bir satın alım açar. Abonelik, reklam ve hesap yok. Türkçe ve İngilizce.</p>
 </div></div></section>
 </main>
-<footer><div class="w"><span>© 2026 Karanfeel Labs</span><a href="gizlilik/" data-en="Privacy policy">Gizlilik politikası</a><a href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a></div></footer>
+<footer><div class="w"><span>© 2026 Karanfeel Labs</span><a href="gizlilik/" data-en="Privacy policy">Gizlilik politikası</a><a href="kosullar/" data-en="Terms of use">Kullanım koşulları</a><a href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a></div></footer>
 <script>
 let l=(new URLSearchParams(location.search).get('lang')||navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en';const q=document.querySelectorAll('[data-en]');q.forEach(e=>e.dataset.tr=e.textContent);
 function go(){document.documentElement.lang=l;q.forEach(e=>e.textContent=e.dataset[l]);const e=l=='en';document.title=e?'Last Page':'Son Sayfa';baslik.src=e?'baslik_en.png':'baslik.png';baslik.alt=document.title;roman.src=e?'roman_en.jpg':'roman.jpg';roman.alt=e?'A comic page from the game':'Oyundan bir çizgi roman sayfası';document.getElementById('lang').textContent=e?'TR':'EN'}

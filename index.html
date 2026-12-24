@@ -109,6 +109,10 @@ section { padding: 80px 0; }
 .bubble.b { bottom: 40px; right: 20px; }
 @media (max-width: 860px) { .app { grid-template-columns: 1fr; } .app .info { padding: 32px 26px; } .bubble.a { left: 12px; } }
 
+.app + .app { margin-top: 28px; }
+.app.t372 .visual { background: #0b1117 url(/t-372/oyun-hat.jpg) 38% 50% / cover; min-height: 300px; }
+.app.t372 .tags span { background: #F6D9D3; color: #8E2116; }
+
 .soon { margin-top: 22px; border: 1px dashed var(--rose); border-radius: 26px; padding: 30px; text-align: center; }
 .soon h3 { font-family: var(--serif); font-weight: 400; font-size: 26px; margin: 8px 0 6px; }
 .soon p { color: var(--muted); margin: 0; }
@@ -229,6 +233,23 @@ footer nav a { font-size: 12px; }
       <div class="visual"><img src="/piyon/img/kasif.jpg" alt="" width="1280" height="720" style="border-radius:16px;height:auto"></div>
     </div>
 
+    <div class="app reveal t372" id="t-372">
+      <div class="visual" aria-hidden="true"></div>
+      <div class="info">
+        <div class="head">
+          <img src="/t-372/simge.png" alt="T-372">
+          <div><h3>T-372</h3><span data-en="Story game · coming to iOS and Android">Hikâye oyunu · yakında iOS ve Android’de</span></div>
+        </div>
+        <p data-en="A story game. One night in Istanbul, told like a comic book: a helmet number is wanted, and it is registered to you.">Bir hikâye oyunu. İstanbul’da tek gece, çizgi roman gibi anlatılıyor: bir kask numarası aranıyor ve o numara senin üstüne kayıtlı.</p>
+        <div class="tags">
+          <span data-en="38 chapters">38 bölüm</span>
+          <span data-en="First 9 free">İlk 9’u ücretsiz</span>
+          <span data-en="No ads">Reklam yok</span>
+        </div>
+        <a class="btn" style="text-transform:none;letter-spacing:.04em" href="/t-372/"><span data-en="See the game">Oyunu gör</span> →</a>
+      </div>
+    </div>
+
     <div class="soon reveal">
       <div class="caps" data-en="In the works">Yolda</div>
       <h3 data-en="More apps are on the way">Yeni uygulamalar yolda</h3>
@@ -253,6 +274,7 @@ footer nav a { font-size: 12px; }
     <nav>
       <a href="https://milaviapp.com">Milavi</a>
       <a href="/piyon/">Piyon</a>
+      <a href="/t-372/">T-372</a>
       <a href="https://milaviapp.com/privacy/" data-en="Milavi privacy">Milavi gizlilik</a>
       <a href="https://milaviapp.com/terms/" data-en="Milavi terms">Milavi koşullar</a>
     </nav>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T-372: Kapı 4</title>
+<meta name="description" content="İstanbul'da tek gecede geçen, çizgi roman gibi anlatılan telefon oyunu. Bir numara aranıyor: T-372. O numara senin.">
+<meta property="og:title" content="T-372: Kapı 4 / Who Closed the Gate">
+<meta property="og:description" content="Bir gece, bir numara. Aranan polis sensin.">
+<meta property="og:image" content="https://karanfeel.com/t-372/oyun-hat.jpg">
+<meta property="og:url" content="https://karanfeel.com/t-372/">
+<link rel="canonical" href="https://karanfeel.com/t-372/">
+<link rel="icon" href="simge.png"><link rel="apple-touch-icon" href="simge.png">
+<style>
+@font-face{font-family:Bebas;src:url(yazi/BebasNeue-Regular.ttf);font-display:swap}
+@font-face{font-family:Barlow;src:url(yazi/BarlowCondensed-SemiBold.ttf);font-weight:600;font-display:swap}
+:root{color-scheme:light;--kagit:#fff4de;--gece:#0b1117;--kirmizi:#c9200f;--sari:#ffc71a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--kagit);color:var(--gece);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--sari);outline-offset:3px}
+h1,h2{font-family:Bebas,Impact,sans-serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,58px)}
+.ic{max-width:1240px;margin:auto;padding:0 max(18px,3vw)}
+header{background:var(--gece);color:var(--kagit)}
+header .ic{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:16px}
+header a{text-decoration:none;padding:10px 0}
+button{font:600 18px Barlow,sans-serif;background:none;border:2px solid var(--kagit);color:var(--kagit);min-width:52px;min-height:44px;cursor:pointer}
+.kapak{background:var(--gece);color:var(--kagit);padding-bottom:clamp(28px,4vw,56px)}
+.kapak .ic{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,44px);align-items:center}
+.kapak img{width:100%;height:clamp(300px,52vw,560px);object-fit:cover;object-position:0 50%;border:5px solid var(--kagit)}
+h1{font-size:clamp(104px,15vw,196px);line-height:.84;text-shadow:.035em .035em 0 var(--kirmizi)}
+h1+p{font:400 clamp(28px,3.4vw,44px)/1 Bebas,Impact,sans-serif;margin:.4em 0 0;color:var(--sari)}
+.kapak .soz{font-size:19px;max-width:34ch;margin:20px 0 26px}
+.yakinda{display:inline-block;background:var(--kirmizi);color:#fff;font:600 21px/1.2 Barlow,sans-serif;padding:14px 26px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+section{padding:clamp(44px,6vw,88px) 0}
+.kare{border:5px solid var(--gece);width:100%;height:100%;object-fit:cover}
+.sayfa{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:28px}
+.k1{grid-column:span 12}.k2{grid-column:span 7}.k3{grid-column:span 5}
+.kutu{background:#fff;border:3px solid var(--gece);padding:14px 20px;margin:0;font-size:18px}
+.hikaye .ic>p{max-width:62ch}
+.oyna{background:var(--kirmizi);color:#fff}
+.oyna .ic{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
+.telefon{background:#05080b;border-radius:clamp(20px,3vw,38px);padding:clamp(8px,1vw,13px);box-shadow:0 14px 0 rgba(0,0,0,.25)}
+.telefon img{border-radius:clamp(13px,2vw,27px);width:100%;height:auto}
+ul{list-style:none;padding:0;margin:22px 0 0}
+li{padding:11px 0;border-top:2px solid rgba(255,255,255,.35)}
+li b{font:400 25px/1.2 Bebas,Impact,sans-serif;display:block}
+.dizi{display:grid;grid-template-columns:repeat(19,minmax(0,1fr));gap:5px;margin:30px 0 18px}
+.dizi i{height:clamp(34px,5vw,62px);background:var(--gece);transform:skewX(-9deg)}
+.dizi i.b{background:var(--kirmizi)}
+.iki{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,44px)}
+.iki b{font:400 clamp(28px,3.4vw,40px)/1.05 Bebas,Impact,sans-serif;display:block}.iki div:first-child b{color:var(--kirmizi)}
+.iki p{margin:.4em 0 0;max-width:46ch}
+footer{background:var(--gece);color:var(--kagit);padding:40px 0 52px}
+footer .ic{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+footer img{width:92px;height:auto;border-radius:21px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}footer nav a{padding:10px 0}
+footer p{margin:6px 0 0;font-size:15px;color:#c9c0af}
+@media(max-width:760px){.kapak .ic,.oyna .ic{grid-template-columns:minmax(0,1fr)}.kapak img{height:58vw;order:-1}.k2,.k3{grid-column:span 12}.oyna .metin{order:-1}}
+@media(max-width:480px){.iki{grid-template-columns:minmax(0,1fr)}.dizi{gap:3px}footer .ic{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="ic"><a href="/">Karanfeel</a><button id="dil" type="button" aria-label="English">EN</button></div></header>
+<main>
+<div class="kapak"><div class="ic">
+  <div><h1>T-372</h1><p data-en="Who closed the gate">Kapı 4</p>
+  <p class="soz" data-en="One night, one number. You are the wanted officer, and the camera only shows the back of a helmet.">Bir gece, bir numara. Aranan polis sensin ve kamera yalnızca bir kaskın arkasını gösteriyor.</p>
+  <span class="yakinda" data-en="Coming soon to iPhone and Android">Yakında iPhone ve Android'de</span></div>
+  <img src="kask.jpg" width="1180" height="425" alt="Arkasında T-372 yazan çevik kuvvet kaskı" data-alt-en="Riot helmet with T-372 on its back">
+</div></div>
+
+<section class="hikaye"><div class="ic">
+  <h2 data-en="The order came at 19.24">Emir 19.24'te geldi</h2>
+  <p data-en="Istanbul, the night of a stadium concert. The radio says close Gate 4, and riot officer Yusuf pulls the lever. There are still people inside. Soon every screen is looking for T-372, a helmet registered to him.">İstanbul, statta konser gecesi. Telsiz Kapı 4'ü kapat diyor ve çevik kuvvet polisi Yusuf kolu çekiyor. İçeride hâlâ insanlar var. Çok geçmeden bütün ekranlar T-372'yi arıyor; o kask Yusuf'un üstüne kayıtlı.</p>
+  <div class="sayfa">
+    <img class="kare k1" src="kalabalik.jpg" width="1935" height="498" alt="Kapalı kepengin önünde kalabalık: Neden durduk?" data-alt-en="A crowd in front of the closed shutter. The balloon says: Why did we stop?">
+    <img class="kare k2" src="gum.jpg" width="745" height="342" alt="İçeriden yumruklanan kepenk" data-alt-en="The shutter being pounded from inside">
+    <img class="kare k3" src="yusuf.jpg" width="580" height="420" alt="Yusuf, kaskıyla" data-alt-en="Yusuf in his helmet">
+    <p class="kutu k1" data-en="At seven in the morning all the footage will be erased. Until then, find out who gave the order.">Sabah yedide bütün kayıtlar silinecek. O saate kadar emri kimin verdiğini bul.</p>
+  </div>
+</div></section>
+
+<section class="oyna"><div class="ic">
+  <div class="telefon"><img src="oyun-kepenk.jpg" width="1600" height="739" alt="Oyundan görüntü: kepenk inerken Harun uyarıyor" data-alt-en="Gameplay: Harun shouts a warning while the shutter comes down"></div>
+  <div class="metin"><h2 data-en="Every button says what it does">Her tuş ne yaptığını söyler</h2>
+  <ul>
+    <li><b data-en="Hold the line">Hattı tut</b><span data-en="Give the command as the ring closes, or stop the shutter halfway.">Halka kapanırken komutu ver ya da kepengi yarıda bırak.</span></li>
+    <li><b data-en="Follow the evidence">İzi sür</b><span data-en="Scrub footage frame by frame, scan radio frequencies, put the report in order.">Kaydı kare kare sar, telsiz frekanslarını tara, tutanağı sıraya diz.</span></li>
+    <li><b data-en="Don't get caught">Yakalanma</b><span data-en="Sneak past patrols, tail suspects, run across rooftops.">Devriyelerin arasından sız, şüpheliyi takip et, çatılarda koş.</span></li>
+    <li><b data-en="Live with your choices">Kararını taşı</b><span data-en="What you say comes back in later chapters and leads to one of three endings.">Söylediklerin sonraki bölümlerde karşına çıkar, üç sondan birine götürür.</span></li>
+  </ul></div>
+</div></section>
+
+<section><div class="ic">
+  <h2 data-en="Nine chapters are free">İlk dokuz bölüm ücretsiz</h2>
+  <div class="dizi" id="dizi" aria-hidden="true"></div>
+  <div class="iki">
+    <div><b data-en="Chapters 1 to 9">1–9. bölümler</b><p data-en="Free from the first download. No account, no ads.">İndirir indirmez ücretsiz. Hesap yok, reklam yok.</p></div>
+    <div><b data-en="Chapters 10 to 38">10–38. bölümler</b><p data-en="One purchase inside the game opens the rest of the night for good. No subscription.">Oyun içindeki tek satın alım gecenin kalanını kalıcı olarak açar. Abonelik yok.</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="ic"><img src="simge.png" width="512" height="512" alt="">
+  <div><nav><a href="gizlilik/" data-en="Privacy policy">Gizlilik politikası</a><a href="mailto:privacy@karanfeel.com" data-en="Support: privacy@karanfeel.com">Destek: privacy@karanfeel.com</a><a href="/">Karanfeel Labs</a></nav>
+  <p data-en="All people, institutions and events are fictional. The game is in Turkish only.">Kişi, kurum ve olaylar tümüyle kurgusaldır. Oyunun dili Türkçedir.</p><p>© 2026 Karanfeel Labs</p></div>
+</div></footer>
+<script>
+{
+  document.getElementById('dizi').innerHTML = Array.from({ length: 38 }, (_, i) => `<i${i < 9 ? ' class="b"' : ''}></i>`).join('');
+  let dil = (new URLSearchParams(location.search).get('lang') || navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+  const y = [...document.querySelectorAll('[data-en]')], g = [...document.querySelectorAll('[data-alt-en]')], d = document.getElementById('dil');
+  y.forEach((e) => { e.dataset.tr = e.textContent; }); g.forEach((e) => { e.dataset.altTr = e.alt; });
+  const uygula = () => {
+    const en = dil === 'en'; document.documentElement.lang = dil; document.title = en ? 'T-372: Who Closed the Gate' : 'T-372: Kapı 4';
+    y.forEach((e) => { e.textContent = en ? e.dataset.en : e.dataset.tr; }); g.forEach((e) => { e.alt = en ? e.dataset.altEn : e.dataset.altTr; });
+    d.textContent = en ? 'TR' : 'EN'; d.setAttribute('aria-label', en ? 'Türkçe' : 'English');
+  };
+  d.addEventListener('click', () => { dil = dil === 'en' ? 'tr' : 'en'; uygula(); }); uygula();
+}
+</script>
+</body>
+</html>

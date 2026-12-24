@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Son Sayfa · Last Page</title>
+<meta name="description" content="Son Sayfa: çizgi roman sayfalarının içinde geçen hikâye oyunu. iPhone ve Android için.">
+<meta property="og:title" content="Son Sayfa · Last Page"><meta property="og:description" content="Yarının gazetesi seni yazıyor. Son sayfayı sen değiştir."><meta property="og:image" content="https://karanfeel.com/sonsayfa/kapak.jpg">
+<link rel="icon" href="simge.png"><link rel="apple-touch-icon" href="simge.png">
+<style>
+:root{--ink:#15120f;--paper:#efe5cc;--white:#fffaf0;--red:#c8321f;--dim:#6b614d;--f:"Avenir Next Condensed","Arial Narrow","Roboto Condensed",Arial,sans-serif;--b:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 var(--b)}img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}h1,h2,h3{font-family:var(--f);font-weight:800;line-height:1.1;margin:0}h2{font-size:clamp(30px,5vw,46px);text-wrap:balance}
+.top{position:absolute;inset:0 0 auto;z-index:2;color:var(--white)}.top .w{display:flex;justify-content:space-between;align-items:center;height:64px}.top a{text-decoration:none;font-weight:600;font-size:15px}
+.lang{background:var(--ink);color:var(--white);border:2px solid var(--white);font:700 14px var(--b);padding:9px 14px;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd98a;outline-offset:3px}
+.hero{background:#6d170d url(kapak.jpg) 62% 40%/cover;color:var(--white);min-height:min(88vh,760px);display:flex;align-items:center;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(45,10,6,.82),rgba(45,10,6,.25) 60%,transparent)}
+.hero .w{position:relative;width:100%;padding-top:90px;padding-bottom:60px}.hero h1 img{width:min(430px,82vw)}.hero p{max-width:15em;font-size:21px;margin:22px 0}
+.soon{display:inline-block;background:var(--ink);border-bottom:5px solid var(--red);padding:14px 20px;font-weight:700}
+section{padding:72px 0}.lead{max-width:36em;margin:18px 0 0;font-size:20px}
+.pic{border:6px solid var(--ink);background:var(--ink);margin:0}.pic img{width:100%}
+.grid{display:grid;gap:18px;grid-template-columns:1fr 1fr;margin-top:36px}.grid .big{grid-column:1/-1}
+figcaption{background:var(--ink);color:var(--paper);padding:10px 12px 5px;font-size:16px}
+.dark{background:var(--ink);color:var(--paper)}.does{display:grid;gap:26px 40px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:34px}.does h3{font-size:25px;color:#ff8a72}.does p{margin:6px 0 0}
+.price{background:var(--white);border:4px solid var(--ink);padding:30px;margin-top:0}.price p{margin:12px 0 0;max-width:38em}
+footer{border-top:4px solid var(--ink);padding:28px 0 44px;font-size:16px}footer .w{display:flex;flex-wrap:wrap;gap:10px 26px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.hero{background-position:52% 40%}.hero::before{background:linear-gradient(rgba(45,10,6,.7),rgba(45,10,6,.55))}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<div class="top"><div class="w"><a href="/">← Karanfeel</a><button class="lang" id="lang" type="button">EN</button></div></div>
+<header class="hero"><div class="w">
+<h1><img id="baslik" src="baslik.png" alt="Son Sayfa"></h1>
+<p data-en="The city prints tomorrow’s news today. This morning, it printed your name.">Bu şehirde yarının haberi bugünden basılır. Bu sabah senin adın çıktı.</p>
+<span class="soon" data-en="Coming soon to iPhone and Android">Yakında iPhone ve Android’de</span>
+</div></header>
+<main>
+<section><div class="w">
+<h2 data-en="Whatever isn’t printed never happened">Basılmayan şey, olmamıştır</h2>
+<p class="lead" data-en="İz is the twelfth contestant picked by BASKI, the city’s paper. Twelve go in, and one is left on the last page. She finds a bottle of ink that turns whatever she draws real, and a page that already shows how it ends.">İz, şehrin gazetesi BASKI’nın seçtiği on ikinci yarışmacı. On iki kişi girer, son sayfada bir kişi kalır. Eline çizdiğini gerçeğe çeviren bir şişe mürekkep ve sonunu şimdiden gösteren bir sayfa geçer.</p>
+<div class="grid">
+<figure class="pic big"><img id="roman" src="roman.jpg" alt="Oyundan bir çizgi roman sayfası" loading="lazy"><figcaption data-en="The story is told in comic pages, and the panels open into the game.">Hikâye çizgi roman sayfalarıyla anlatılır, kareler oyuna açılır.</figcaption></figure>
+<figure class="pic"><img src="maden.jpg" alt="Mürekkep Madeni bölümü" loading="lazy"><figcaption data-en="The Ink Mine: slip into one shadow, step out of another.">Mürekkep Madeni: bir gölgeye dal, öbüründen çık.</figcaption></figure>
+<figure class="pic"><img src="arsiv.jpg" alt="Arşiv bölümü" loading="lazy"><figcaption data-en="The Archive: ride the wind between the shelves.">Arşiv: rafların arasında rüzgârla yüksel.</figcaption></figure>
+</div></div></section>
+<section class="dark"><div class="w">
+<h2 data-en="What you do">Ne yaparsın</h2>
+<div class="does">
+<div><h3 data-en="Draw">Çiz</h3><p data-en="Drag a finger to draw a bridge, then run across it.">Parmağınla köprü çiz, üstünden koş.</p></div>
+<div><h3 data-en="Hide">Saklan</h3><p data-en="Erasers hunt with light. Stay out of it or be wiped off the page.">Silgiler ışıkla avlanır. Işığa girersen sayfadan silinirsin.</p></div>
+<div><h3 data-en="Reflect">Yansıt</h3><p data-en="Raise your shield and send the light back.">Kalkanını kaldır, ışığı geri gönder.</p></div>
+<div><h3 data-en="Choose">Seç</h3><p data-en="Whom you save changes later pages. There are three endings.">Kimi kurtardığın sonraki sayfaları değiştirir. Üç farklı son var.</p></div>
+</div></div></section>
+<section><div class="w"><div class="price">
+<h2 data-en="Start for free">Ücretsiz başla</h2>
+<p data-en="The first 2 of 10 chapters are free. A single purchase unlocks the rest. No subscription, no ads, no account. Turkish and English.">10 bölümün ilk 2’si ücretsiz. Kalanını tek bir satın alım açar. Abonelik, reklam ve hesap yok. Türkçe ve İngilizce.</p>
+</div></div></section>
+</main>
+<footer><div class="w"><span>© 2026 Karanfeel Labs</span><a href="gizlilik/" data-en="Privacy policy">Gizlilik politikası</a><a href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a></div></footer>
+<script>
+let l=(new URLSearchParams(location.search).get('lang')||navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en';const q=document.querySelectorAll('[data-en]');q.forEach(e=>e.dataset.tr=e.textContent);
+function go(){document.documentElement.lang=l;q.forEach(e=>e.textContent=e.dataset[l]);const e=l=='en';document.title=e?'Last Page':'Son Sayfa';baslik.src=e?'baslik_en.png':'baslik.png';baslik.alt=document.title;roman.src=e?'roman_en.jpg':'roman.jpg';roman.alt=e?'A comic page from the game':'Oyundan bir çizgi roman sayfası';document.getElementById('lang').textContent=e?'TR':'EN'}
+const baslik=document.getElementById('baslik'),roman=document.getElementById('roman');document.getElementById('lang').onclick=()=>{l=l=='tr'?'en':'tr';go()};go();
+</script>
+</body></html>

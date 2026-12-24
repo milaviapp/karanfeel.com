@@ -13,6 +13,7 @@ header a { text-decoration: none; } header button { font: inherit; background: n
 .giris h1 { font-size: clamp(110px, 24vw, 250px); color: var(--turuncu); text-shadow: .025em .025em 0 var(--lacivert); }
 .giris p { font-size: clamp(24px, 3.4vw, 34px); line-height: 1.25; max-width: 720px; margin: 6px auto 18px; text-wrap: balance; }
 .etiket { display: inline-block; background: var(--sari); padding: 8px 20px; border-radius: 10px; }
+.giris .diller { font-size: 20px; margin: 14px auto 0; }
 .ikili { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 34px; text-align: left; }
 .rol { border-radius: 22px; padding: 14px; color: #fff; } .rol img { border-radius: 12px; width: 100%; }
 .rol h2 { font-size: clamp(38px, 6vw, 66px); padding: 14px 6px 4px; } .rol p { margin: 0; padding: 0 6px 8px; font-size: 21px; max-width: none; text-wrap: pretty; }

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kapalı Gişe: Tiyatroda soygun hikâyesi</title>
+<meta name="description" content="Altı tiyatrocu, bir kasa ve üç yıl önceden yazılmış bir oyun. iPhone ve Android için çizgi roman anlatımlı soygun oyunu.">
+<meta property="og:title" content="Kapalı Gişe: Tiyatroda soygun hikâyesi"><meta property="og:description" content="Altı tiyatrocu, bir kasa ve üç yıl önceden yazılmış bir oyun. iPhone ve Android için çizgi roman anlatımlı soygun oyunu."><meta property="og:image" content="https://karanfeel.com/kapaligise/img/kapak.jpg">
+<link rel="icon" href="/kapaligise/simge.png"><link rel="apple-touch-icon" href="/kapaligise/simge.png">
+<link rel="stylesheet" href="/kapaligise/stil.css">
+</head>
+<body>
+<header><div class="w"><a href="/">Karanfeel</a><button id="dil" type="button">English</button></div></header>
+<main>
+<div class="kapak"><img src="/kapaligise/img/kapak.jpg" width="2400" height="1050" alt="Tiyatro ekibi sahnede, arkada dolunay ve kırmızı perde" data-alt="The theatre crew on stage, a full moon and a red curtain behind them">
+<div class="w"><h1 data-en="Sold Out Heist">Kapalı Gişe</h1><p data-en="Everyone will see the heist. No one will know.">Soygunu herkes görecek. Kimse anlamayacak.</p></div></div>
+<div class="w bilgi"><span class="bilet" data-en="Coming soon to iPhone and Android">Yakında iPhone ve Android'de</span><span data-en="In English and Turkish">Türkçe ve İngilizce</span></div>
+<section class="kagit"><div class="w">
+<h2 data-en="The play was written three years ago">Oyun üç yıl önce yazıldı</h2><p data-en="A theatre crew walks up to the vault and finds a script waiting for them. Someone put this heist on paper years ago. The story runs between chapters as a comic.">Bir tiyatro ekibi kasaya girer ve onları bekleyen bir metin bulur. Biri bu soygunu yıllar önce kâğıda dökmüş. Hikâye, bölümlerin arasında çizgi roman olarak sürer.</p>
+<div class="sayfa"><img src="/kapaligise/img/cizgi1-tr.jpg" data-img="cizgi1" width="1600" height="738" loading="lazy" alt="Oyundaki çizgi romandan bir sayfa" data-alt="A page from the in-game comic"><img src="/kapaligise/img/cizgi2-tr.jpg" data-img="cizgi2" width="1600" height="738" loading="lazy" alt="Oyundaki çizgi romandan bir kare" data-alt="A panel from the in-game comic"></div>
+</div></section>
+<section><div class="w">
+<h2 data-en="A new trick in every chapter">Her bölümde başka bir numara</h2>
+<div class="oyun">
+  <figure class="g"><img src="/kapaligise/img/gizlen-tr.jpg" data-img="gizlen" width="1600" height="738" loading="lazy" alt="Gizlen" data-alt="Sneak"><h3 data-en="Sneak">Gizlen</h3><p data-en="Crouch, toss a coin, draw them away. Walk like staff while the guard is watching.">Eğil, para at, dikkat dağıt. Bekçinin gözü üstündeyken doğru yürü.</p></figure>
+  <figure class="g"><img src="/kapaligise/img/kayik-tr.jpg" data-img="kayik" width="1600" height="738" loading="lazy" alt="Kanaldan kaç" data-alt="Escape by canal"><h3 data-en="Escape by canal">Kanaldan kaç</h3><p data-en="Row through the rain and slip between the barges.">Yağmurda kürek çek, mavnaların arasından sıyrıl.</p></figure>
+  <figure><img src="/kapaligise/img/konus-tr.jpg" data-img="konus" width="1600" height="738" loading="lazy" alt="Rolden çıkma" data-alt="Stay in character"><h3 data-en="Stay in character">Rolden çıkma</h3><p data-en="One of three lines saves you. The clock is running.">Üç cevaptan biri seni kurtarır. Süre akıyor.</p></figure>
+  <figure><img src="/kapaligise/img/muhur-tr.jpg" data-img="muhur" width="1600" height="738" loading="lazy" alt="Kasayı aç" data-alt="Crack the vault"><h3 data-en="Crack the vault">Kasayı aç</h3><p data-en="Turn the dial and slow down when the needle trembles.">Kadranı çevir, iğne titreyince yavaşla.</p></figure>
+  <figure><img src="/kapaligise/img/dam-tr.jpg" data-img="dam" width="1600" height="738" loading="lazy" alt="Damdan geç" data-alt="Cross the roofs"><h3 data-en="Cross the roofs">Damdan geç</h3><p data-en="Lean into the wind and keep your balance.">Rüzgâra karşı yaslan, dengeni bul.</p></figure>
+</div>
+</div></section>
+<section class="gise"><div class="w">
+<h2 data-en="The first 5 chapters are free">İlk 5 bölüm ücretsiz</h2>
+<div class="kart"><p data-en="One purchase unlocks the other 22.">Kalan 22 bölüm tek bir satın almayla açılır.</p><p data-en="No ads, no subscription.">Reklam yok, abonelik yok.</p><p data-en="Plays offline too.">İnternetsiz de oynanır.</p></div>
+</div></section>
+</main>
+<footer><div class="w"><span>© 2026 Karanfeel Labs</span><a href="/kapaligise/gizlilik/" data-en="Privacy">Gizlilik</a><a href="/kapaligise/kosullar/" data-en="Terms">Koşullar</a><a href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a></div></footer>
+<script>
+let dil=(new URLSearchParams(location.search).get('lang')||navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en';
+const yazi=document.querySelectorAll('[data-en]'),resim=document.querySelectorAll('[data-alt]');yazi.forEach(e=>e.dataset.tr=e.textContent);resim.forEach(e=>e.dataset.alttr=e.alt);
+function yaz(){document.documentElement.lang=dil;yazi.forEach(e=>e.textContent=e.dataset[dil]);resim.forEach(e=>{e.alt=dil==='tr'?e.dataset.alttr:e.dataset.alt;if(e.dataset.img)e.src='/kapaligise/img/'+e.dataset.img+'-'+dil+'.jpg';});document.getElementById('dil').textContent=dil==='tr'?'English':'Türkçe';document.title=dil==='tr'?'Kapalı Gişe: Tiyatroda soygun hikâyesi':"Sold Out Heist: A theatre crew's heist story";document.querySelectorAll('footer a[href^="/kapaligise/"]').forEach(a=>a.hash=dil==='en'?'en':'');}
+document.getElementById('dil').onclick=()=>{dil=dil==='tr'?'en':'tr';yaz();};yaz();
+</script>
+</body>
+</html>

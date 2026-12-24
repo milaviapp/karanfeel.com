@@ -1,0 +1,37 @@
+@font-face{font-family:Bebas;src:url(BebasNeue-Regular.ttf);font-display:swap}
+@font-face{font-family:BarlowC;src:url(BarlowCondensed-SemiBold.ttf);font-display:swap}
+:root{--gece:#141a2e;--gece2:#1d2742;--perde:#8f1730;--amber:#ffb224;--kagit:#f0e4c6;--murekkep:#15182a;--petrol:#1f6f72}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--gece)}
+body{margin:0;background:var(--gece);color:var(--kagit);font:21px/1.45 BarlowC,"Arial Narrow",sans-serif}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Bebas,Impact,sans-serif;font-weight:400;line-height:.95;margin:0;text-wrap:balance}
+:focus-visible{outline:4px solid var(--amber);outline-offset:3px}
+header{position:absolute;inset:0 0 auto;z-index:3}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+button{font:inherit;cursor:pointer;color:inherit;background:rgba(20,26,46,.75);border:2px solid var(--kagit);border-radius:4px;min-height:44px;padding:2px 16px}
+.kapak{position:relative;overflow:hidden;background:var(--perde)}
+.kapak>img{width:100%;height:min(92vh,56vw);min-height:560px;object-fit:cover;object-position:50% 60%}
+.kapak::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,26,46,.55),transparent 34%,transparent 55%,var(--gece) 99%)}
+.kapak .w{position:absolute;inset:auto 0 0;z-index:2;padding-bottom:26px}
+.kapak h1{font-size:clamp(84px,17vw,218px);color:var(--amber);-webkit-text-stroke:.055em var(--murekkep);paint-order:stroke fill;transform:rotate(-2deg);transform-origin:0 100%;margin-left:-.02em}
+.kapak p{font-size:clamp(24px,3.1vw,36px);line-height:1.2;margin:12px 0 0;max-width:22em;text-wrap:balance}
+.bilgi{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;padding-top:18px;padding-bottom:70px}
+.bilet{display:inline-block;background:var(--amber);color:var(--murekkep);padding:12px 34px;font-size:23px;clip-path:polygon(0 0,100% 0,100% 28%,calc(100% - 11px) 50%,100% 72%,100% 100%,0 100%,0 72%,11px 50%,0 28%)}
+section{padding:84px 0}section h2{font-size:clamp(48px,7.4vw,92px)}section h2+p{font-size:24px;max-width:34em;margin:16px 0 0;text-wrap:pretty}
+.kagit{background:var(--kagit);color:var(--murekkep)}
+.sayfa{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-top:36px}
+.sayfa img{width:100%;height:100%;object-fit:cover;object-position:0 50%;border:4px solid var(--murekkep);background:var(--murekkep)}
+.oyun{display:grid;grid-template-columns:repeat(6,1fr);gap:34px 22px;margin-top:44px}
+.oyun figure{margin:0;grid-column:span 2}.oyun figure.g{grid-column:span 3}
+.oyun img{width:100%;border:4px solid var(--murekkep);outline:2px solid rgba(240,228,198,.28)}
+.oyun h3{font-size:36px;color:var(--amber);margin:16px 0 4px}.oyun p{margin:0;text-wrap:pretty}
+.gise{background:var(--perde)}.gise .w{display:grid;grid-template-columns:1fr 1fr;gap:24px 60px;align-items:center}
+.gise .kart{background:var(--kagit);color:var(--murekkep);padding:34px 46px;font-size:24px;clip-path:polygon(0 0,100% 0,100% 42%,calc(100% - 18px) 50%,100% 58%,100% 100%,0 100%,0 58%,18px 50%,0 42%)}
+.kart p{margin:0;padding:12px 0}.kart p+p{border-top:3px dashed rgba(21,24,42,.3)}
+footer{padding:34px 0 54px}footer .w{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center}footer span{margin-right:auto}footer a{display:inline-flex;align-items:center;min-height:44px}
+.yazi{background:var(--kagit);color:var(--murekkep)}.yazi header{position:static;background:var(--gece);color:var(--kagit)}
+.metin{max-width:720px;padding-top:20px;padding-bottom:70px;font:18px/1.6 -apple-system,"Segoe UI",Arial,sans-serif}.metin h1{font-size:clamp(50px,9vw,72px);margin:34px 0 10px}.metin h2{font-size:34px;margin:32px 0 4px}.metin p{margin:4px 0 12px}.metin hr{margin:60px 0 0;border:0;border-top:3px dashed}
+@media (max-width:760px){section{padding:58px 0}.sayfa,.gise .w{grid-template-columns:1fr}.oyun figure,.oyun figure.g{grid-column:1/-1}.kapak>img{min-height:0;height:74vh;object-position:42% 60%}.gise .kart{padding:26px 34px}.bilgi{padding-bottom:20px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

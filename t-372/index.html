@@ -67,7 +67,7 @@ footer p{margin:6px 0 0;font-size:15px;color:#c9c0af}
 <div class="kapak"><div class="ic">
   <div><h1>T-372</h1><p data-en="Who closed the gate">Kapı 4</p>
   <p class="soz" data-en="One night, one number. You are the wanted officer, and the camera only shows the back of a helmet.">Bir gece, bir numara. Aranan polis sensin ve kamera yalnızca bir kaskın arkasını gösteriyor.</p>
-  <span class="platform" data-en="For iPhone and Android">iPhone ve Android için</span></div>
+  <a class="platform" style="text-decoration:none" href="https://apps.apple.com/app/id6852178113" data-en="Download on the App Store">App Store’dan indir</a><p style="margin:12px 0 0" data-en="For iPhone and Android">iPhone ve Android için</p></div>
   <img src="kask.jpg" width="1180" height="425" alt="Arkasında T-372 yazan çevik kuvvet kaskı" data-alt-en="Riot helmet with T-372 on its back">
 </div></div>
 
@@ -94,12 +94,13 @@ footer p{margin:6px 0 0;font-size:15px;color:#c9c0af}
 </div></section>
 
 <section><div class="ic">
-  <h2 data-en="Nine chapters are free">İlk dokuz bölüm ücretsiz</h2>
+  <h2 data-en="One night, 38 chapters">Tek gece, 38 bölüm</h2>
   <div class="dizi" id="dizi" aria-hidden="true"></div>
   <div class="iki">
-    <div><b data-en="Chapters 1 to 9">1–9. bölümler</b><p data-en="Free. No account, no ads.">Ücretsiz. Hesap yok, reklam yok.</p></div>
-    <div><b data-en="Chapters 10 to 38">10–38. bölümler</b><p data-en="One purchase inside the game opens the rest of the night for good. No subscription.">Oyun içindeki tek satın alım gecenin kalanını kalıcı olarak açar. Abonelik yok.</p></div>
+    <div><b data-en="No account, no ads">Hesap yok, reklam yok</b><p data-en="No subscription either.">Abonelik de yok.</p></div>
+    <div><b data-en="Three endings">Üç farklı son</b><p data-en="Your choices decide which one you see.">Hangisini göreceğini kararların belirler.</p></div>
   </div>
+  <p style="margin:22px 0 0"><small data-en="Contains in-app purchases">Oyun içi satın alma içerir</small></p>
 </div></section>
 </main>
 <footer><div class="ic"><img src="simge.png" width="512" height="512" alt="">
@@ -108,7 +109,7 @@ footer p{margin:6px 0 0;font-size:15px;color:#c9c0af}
 </div></footer>
 <script>
 {
-  document.getElementById('dizi').innerHTML = Array.from({ length: 38 }, (_, i) => `<i${i < 9 ? ' class="b"' : ''}></i>`).join('');
+  document.getElementById('dizi').innerHTML = Array.from({ length: 38 }, (_, i) => `<i${i === 3 ? ' class="b"' : ''}></i>`).join('');
   let dil = (new URLSearchParams(location.search).get('lang') || navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en';
   const y = [...document.querySelectorAll('[data-en]')], g = [...document.querySelectorAll('[data-alt-en]')], d = document.getElementById('dil');
   y.forEach((e) => { e.dataset.tr = e.textContent; }); g.forEach((e) => { e.dataset.altTr = e.alt; });

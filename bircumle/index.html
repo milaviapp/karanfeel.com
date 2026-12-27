@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bir Cümle: Yapay Zeka Hikayesi</title>
+<meta name="description" content="Bir cümleyle başlayan hikâyeli telefon oyunu. Mehmet ve Pınar, sevdikleri biri için bir oyun yapıyor.">
+<meta property="og:title" content="Bir Cümle: Yapay Zeka Hikayesi / One Prompt: AI Game Story">
+<meta property="og:description" content="Her şey bir cümleyle başladı: Bir oyun yapalım.">
+<meta property="og:image" content="https://karanfeel.com/bircumle/img/masa.jpg">
+<meta property="og:url" content="https://karanfeel.com/bircumle/">
+<link rel="canonical" href="https://karanfeel.com/bircumle/">
+<link rel="icon" href="/bircumle/simge.png"><link rel="apple-touch-icon" href="/bircumle/simge.png">
+<link rel="stylesheet" href="/bircumle/stil.css">
+</head>
+<body class="oyun">
+<header><div class="w"><a href="/">Karanfeel</a><button id="dil" type="button">English</button></div></header>
+<main>
+<div class="kapak"><img src="/bircumle/img/masa.jpg" width="2000" height="1125" alt="Mehmet ve Pınar evde, bilgisayar başında" data-alt="Mehmet and Pınar at home, working at the computer">
+<div class="not"><h1 data-en="One Prompt">Bir Cümle</h1><p class="alt" data-en="AI Game Story">Yapay Zeka Hikayesi</p><p data-en="It all starts with one sentence: “Let’s make a game.”">Her şey bir cümleyle başlıyor: “Bir oyun yapalım.”</p></div></div>
+<section class="w"><h2 data-en="Making a game for someone you love">Sevdiğin birine oyun yapmak</h2>
+<p data-en="Mehmet wants to finish a game for a very particular person, by a very particular day. He has never made one before. In the evenings he sits at the table with Pınar, tells an AI what he has in mind, and they build it bit by bit. You decide what they say.">Mehmet, belli bir kişi için, belli bir güne bir oyun yetiştirmek istiyor. Daha önce hiç oyun yapmamış. Akşamları Pınar’la masaya oturuyor, aklındakini bir yapay zekâya anlatıyor ve oyunu parça parça kuruyorlar. Ne söyleyeceklerine sen karar veriyorsun.</p>
+<p data-en="Your choices shape the game they make, so everyone ends up with a different one.">Seçimlerin yaptıkları oyunu değiştirir; bu yüzden herkesin oyunu başka olur.</p></section>
+<section class="w genis kareler">
+<figure><img src="/bircumle/img/sokak.jpg" width="1400" height="788" loading="lazy" alt="Mahalle" data-alt="The neighbourhood"><h3 data-en="The neighbourhood">Mahalle</h3><p data-en="Walk around a neighbourhood in Ankara, talk to people, take photos. The pieces of your game come from the street.">Ankara’da bir mahallede dolaş, konuş, fotoğraf çek. Oyunun parçaları sokaktan çıkar.</p></figure>
+<figure><img src="/bircumle/img/oda.jpg" width="1400" height="788" loading="lazy" alt="Senin oyunun" data-alt="Your own game"><h3 data-en="Your own game">Senin oyunun</h3><p data-en="Every sentence you write at the table changes something in the game. Then you play it yourself.">Masada yazdığın her cümle oyunda bir şeyi değiştirir. Sonra o oyunu kendin oynarsın.</p></figure>
+<figure><img src="/bircumle/img/karar.jpg" width="1400" height="788" loading="lazy" alt="Karar senin" data-alt="Your call"><h3 data-en="Your call">Karar senin</h3><p data-en="Where should the player look from? What happens when they fall? Try it, and change it if you don’t like it.">Oyuncu nereden baksın, düşünce ne olsun? Denersin, beğenmezsen değiştirirsin.</p></figure>
+<figure><img src="/bircumle/img/sahaf.jpg" width="1400" height="788" loading="lazy" alt="Birine oynat" data-alt="Let someone play"><h3 data-en="Let someone play">Birine oynat</h3><p data-en="Hand your game to somebody else and watch where they get stuck.">Yaptığın oyunu başkasının eline ver, nerede takıldığını izle.</p></figure>
+</section>
+<section class="w son"><h2 data-en="Good to know">Bilmen gerekenler</h2>
+<ul><li data-en="This is a story game, not a course.">Bu bir hikâye oyunu, ders değil.</li><li data-en="The AI is a character in the story. There is no live AI in the game, and nothing you write leaves your phone.">Yapay zekâ hikâyedeki bir karakter. Oyunda canlı yapay zekâ yok, yazdıkların telefonundan çıkmaz.</li><li data-en="11 chapters, voiced in Turkish and English.">11 bölüm, Türkçe ve İngilizce seslendirme.</li><li data-en="No ads, no account, no subscription.">Reklam, hesap ve abonelik yok.</li><li data-en="Designed for iPhone and Android.">iPhone ve Android için tasarlandı.</li></ul>
+<p><small data-en="Contains in-app purchases">Oyun içi satın alma içerir</small></p></section>
+</main>
+<footer><div class="w"><span>© 2026 Karanfeel Labs</span><a href="/bircumle/gizlilik/" data-en="Privacy">Gizlilik</a><a href="/bircumle/kosullar/" data-en="Terms">Koşullar</a><a href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a></div></footer>
+<script>
+let dil=(new URLSearchParams(location.search).get('lang')||navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en';
+const y=document.querySelectorAll('[data-en]'),r=document.querySelectorAll('[data-alt]'),d=document.getElementById('dil');y.forEach(e=>e.dataset.tr=e.textContent);r.forEach(e=>e.dataset.alttr=e.alt);
+function yaz(){document.documentElement.lang=dil;y.forEach(e=>e.textContent=e.dataset[dil]);r.forEach(e=>e.alt=dil==='tr'?e.dataset.alttr:e.dataset.alt);d.textContent=dil==='tr'?'English':'Türkçe';document.title=dil==='tr'?'Bir Cümle: Yapay Zeka Hikayesi':'One Prompt: AI Game Story';document.querySelectorAll('footer a[href^="/bircumle/"]').forEach(a=>a.hash=dil==='en'?'en':'')}
+d.onclick=()=>{dil=dil==='tr'?'en':'tr';yaz()};yaz();
+</script>
+</body>
+</html>

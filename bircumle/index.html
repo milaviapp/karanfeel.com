@@ -9,34 +9,77 @@
 <meta property="og:description" content="Her şey bir cümleyle başladı: Bir oyun yapalım.">
 <meta property="og:image" content="https://karanfeel.com/bircumle/img/masa.jpg">
 <meta property="og:url" content="https://karanfeel.com/bircumle/">
+<meta name="theme-color" content="#3b2a20">
 <link rel="canonical" href="https://karanfeel.com/bircumle/">
 <link rel="icon" href="/bircumle/simge.png"><link rel="apple-touch-icon" href="/bircumle/simge.png">
-<link rel="stylesheet" href="/bircumle/stil.css">
+<link rel="preload" href="/bircumle/Shantell-Kalin.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/bircumle/stil.css"><link rel="stylesheet" href="/bircumle/oyun.css">
 </head>
 <body class="oyun">
-<header><div class="w"><a href="/">Karanfeel</a><button id="dil" type="button">English</button></div></header>
+<header><a href="/">Karanfeel</a><button id="dil" type="button">English</button></header>
 <main>
-<div class="kapak"><img src="/bircumle/img/masa.jpg" width="2000" height="1125" alt="Mehmet ve Pınar evde, bilgisayar başında" data-alt="Mehmet and Pınar at home, working at the computer">
-<div class="not"><h1 data-en="One Prompt">Bir Cümle</h1><p class="alt" data-en="AI Game Story">Yapay Zeka Hikayesi</p><p data-en="It all starts with one sentence: “Let’s make a game.”">Her şey bir cümleyle başlıyor: “Bir oyun yapalım.”</p></div></div>
-<section class="w"><h2 data-en="Making a game for someone you love">Sevdiğin birine oyun yapmak</h2>
-<p data-en="Mehmet wants to finish a game for a very particular person, by a very particular day. He has never made one before. In the evenings he sits at the table with Pınar, tells an AI what he has in mind, and they build it bit by bit. You decide what they say.">Mehmet, belli bir kişi için, belli bir güne bir oyun yetiştirmek istiyor. Daha önce hiç oyun yapmamış. Akşamları Pınar’la masaya oturuyor, aklındakini bir yapay zekâya anlatıyor ve oyunu parça parça kuruyorlar. Ne söyleyeceklerine sen karar veriyorsun.</p>
-<p data-en="Your choices shape the game they make, so everyone ends up with a different one.">Seçimlerin yaptıkları oyunu değiştirir; bu yüzden herkesin oyunu başka olur.</p></section>
-<section class="w genis kareler">
-<figure><img src="/bircumle/img/sokak.jpg" width="1400" height="788" loading="lazy" alt="Mahalle" data-alt="The neighbourhood"><h3 data-en="The neighbourhood">Mahalle</h3><p data-en="Walk around a neighbourhood in Ankara, talk to people, take photos. The pieces of your game come from the street.">Ankara’da bir mahallede dolaş, konuş, fotoğraf çek. Oyunun parçaları sokaktan çıkar.</p></figure>
-<figure><img src="/bircumle/img/oda.jpg" width="1400" height="788" loading="lazy" alt="Senin oyunun" data-alt="Your own game"><h3 data-en="Your own game">Senin oyunun</h3><p data-en="Every sentence you write at the table changes something in the game. Then you play it yourself.">Masada yazdığın her cümle oyunda bir şeyi değiştirir. Sonra o oyunu kendin oynarsın.</p></figure>
-<figure><img src="/bircumle/img/karar.jpg" width="1400" height="788" loading="lazy" alt="Karar senin" data-alt="Your call"><h3 data-en="Your call">Karar senin</h3><p data-en="Where should the player look from? What happens when they fall? Try it, and change it if you don’t like it.">Oyuncu nereden baksın, düşünce ne olsun? Denersin, beğenmezsen değiştirirsin.</p></figure>
-<figure><img src="/bircumle/img/sahaf.jpg" width="1400" height="788" loading="lazy" alt="Birine oynat" data-alt="Let someone play"><h3 data-en="Let someone play">Birine oynat</h3><p data-en="Hand your game to somebody else and watch where they get stuck.">Yaptığın oyunu başkasının eline ver, nerede takıldığını izle.</p></figure>
-</section>
-<section class="w son"><h2 data-en="Good to know">Bilmen gerekenler</h2>
-<ul><li data-en="This is a story game, not a course.">Bu bir hikâye oyunu, ders değil.</li><li data-en="The AI is a character in the story. There is no live AI in the game, and nothing you write leaves your phone.">Yapay zekâ hikâyedeki bir karakter. Oyunda canlı yapay zekâ yok, yazdıkların telefonundan çıkmaz.</li><li data-en="11 chapters, voiced in Turkish and English.">11 bölüm, Türkçe ve İngilizce seslendirme.</li><li data-en="No ads, no account, no subscription.">Reklam, hesap ve abonelik yok.</li><li data-en="Designed for iPhone and Android.">iPhone ve Android için tasarlandı.</li></ul>
-<p><small data-en="Contains in-app purchases">Oyun içi satın alma içerir</small></p></section>
+<div class="acilis">
+<picture><source media="(max-width:720px)" srcset="/bircumle/img/acilis-dik.webp" width="900" height="1300"><img src="/bircumle/img/acilis.webp" width="2000" height="1125" fetchpriority="high" alt="Mehmet ve Pınar mahallede yan yana yürüyor" data-alt="Mehmet and Pınar walking side by side in their neighbourhood"></picture>
+<div class="ad"><h1 data-en="One Prompt">Bir Cümle</h1>
+<div class="yaz" role="img" aria-label="Bir oyun yapalım." data-lab="Let’s make a game."><span id="yazi" aria-hidden="true">Bir oyun yapalım.</span><i aria-hidden="true"></i></div>
+<p data-en="A story game about making a game. It all starts with one sentence.">Oyun yapmanın hikâyesini anlatan bir oyun. Her şey bu cümleyle başlıyor.</p></div>
+</div>
+
+<section class="dunya" id="dunya" data-d="kagit"><div class="ic">
+<h2 data-en="Say it, and the game changes">Söyle, oyun değişsin</h2>
+<p class="bas" data-en="Mehmet and Pınar describe the game they want, and the AI on their laptop builds it. Pick a sentence.">Mehmet ile Pınar istedikleri oyunu anlatıyor, bilgisayardaki yapay zekâ kuruyor. Bir cümle seç.</p>
+<div class="ekran"><img src="/bircumle/img/d_kagit.webp" width="1600" height="602" loading="lazy" alt="Kâğıttan bir mahalle" data-alt="A paper neighbourhood" class="acik" data-k="kagit"><img src="/bircumle/img/d_deniz.webp" width="1600" height="602" loading="lazy" alt="Deniz altında bir oda" data-alt="A room under the sea" data-k="deniz"><img src="/bircumle/img/d_orman.webp" width="1600" height="602" loading="lazy" alt="Ormanda bir oda" data-alt="A room in the woods" data-k="orman"><img src="/bircumle/img/d_uzay.webp" width="1600" height="602" loading="lazy" alt="Uzayda bir oda" data-alt="A room in space" data-k="uzay"></div>
+<div class="cumleler"><button type="button" data-k="kagit" aria-pressed="true" data-en="Make it a paper town.">Kâğıttan bir mahalle olsun.</button><button type="button" data-k="deniz" aria-pressed="false" data-en="Put it under the sea.">Deniz altında geçsin.</button><button type="button" data-k="orman" aria-pressed="false" data-en="How about a forest?">Ormana ne dersin?</button><button type="button" data-k="uzay" aria-pressed="false" data-en="Let’s go to space!">Uzaya gidelim!</button></div>
+<p class="alt2" data-en="Four worlds, four heroes, dozens of small decisions. At the end you play the game you made, so no two players end up with the same one.">Dört dünya, dört kahraman, onlarca küçük karar. Sonunda yaptığın oyunu kendin oynuyorsun; bu yüzden herkesin oyunu başka çıkıyor.</p>
+</div></section>
+
+<section class="kisiler"><div class="ic">
+<h2 data-en="Three at the table">Masada üç kişi</h2>
+<div class="uclu">
+<figure><img src="/bircumle/img/mehmet.webp" width="700" height="840" loading="lazy" alt="Mehmet" data-alt="Mehmet"><figcaption><h3>Mehmet</h3><p data-en="Has never made a game before. He has promised one to someone he loves, and there are 60 days left.">Daha önce hiç oyun yapmadı. Sevdiği birine söz verdi, önünde 60 gün var.</p></figcaption></figure>
+<figure><img src="/bircumle/img/pinar.webp" width="700" height="840" loading="lazy" alt="Pınar" data-alt="Pınar"><figcaption><h3>Pınar</h3><p data-en="Plays every version first. If she gets bored, she says so. Then she puts the tea on.">Her sürümü ilk o oynuyor. Sıkılırsa söylüyor, sonra çayı koyuyor.</p></figcaption></figure>
+<figure><img src="/bircumle/img/dobby.webp" width="700" height="840" loading="lazy" alt="Kedi Dobby" data-alt="Dobby the cat"><figcaption><h3>Dobby</h3><p data-en="Walks on the keyboard at night. Last thing he typed: mmmmmmmmmmmm.">Geceleri klavyede geziyor. Son yazdığı: mmmmmmmmmmmm.</p></figcaption></figure>
+</div></div></section>
+
+<section class="gunler"><div class="ic"><h2 data-en="60 days, 11 chapters">60 gün, 11 bölüm</h2><p class="bas" data-en="Each day something goes wrong, and it ends up in the game.">Her gün başka bir şey ters gidiyor, sonra o da oyuna giriyor.</p></div>
+<div class="serit" tabindex="0" role="group" aria-label="Bölümler" data-lab="Chapters">
+<figure><img src="/bircumle/img/g1.webp" width="800" height="500" loading="lazy" alt=""><figcaption><b data-en="Day 1">1. gün</b><h3 data-en="One sentence">Bir cümle</h3><p data-en="The laptop is open. What do you say?">Bilgisayar açık. Ne yazacaksın?</p></figcaption></figure>
+<figure><img src="/bircumle/img/g2.webp" width="800" height="500" loading="lazy" alt=""><figcaption><b data-en="Day 3">3. gün</b><h3 data-en="Look from elsewhere">Başka yerden bak</h3><p data-en="The path is broken, until you look from the side.">Yol kopuk. Yandan bakana kadar.</p></figcaption></figure>
+<figure><img src="/bircumle/img/g3.webp" width="800" height="500" loading="lazy" alt=""><figcaption><b data-en="Day 10">10. gün</b><h3 data-en="Hollow ground">Yerin altı boş</h3><p data-en="The hero keeps vanishing mid-walk.">Kahraman yürürken birden kayboluyor.</p></figcaption></figure>
+<figure><img src="/bircumle/img/g4.webp" width="800" height="500" loading="lazy" alt=""><figcaption><b data-en="Day 18">18. gün</b><h3 data-en="Everyone’s on the ceiling">Herkes tavanda</h3><p data-en="Even the cat.">Kedi bile.</p></figcaption></figure>
+<figure><img src="/bircumle/img/g5.webp" width="800" height="500" loading="lazy" alt=""><figcaption><b data-en="Day 25">25. gün</b><h3 data-en="What did you say?">Ne dedin sen?</h3><p data-en="The robot does exactly what you tell it.">Robot ne dersen aynen onu yapıyor.</p></figcaption></figure>
+<figure><img src="/bircumle/img/g6.webp" width="800" height="500" loading="lazy" alt=""><figcaption><b data-en="Day 33">33. gün</b><h3 data-en="The sound of Kızılay">Kızılay’ın sesi</h3><p data-en="The game is silent. The city isn’t.">Oyunun sesi yok. Şehrin var.</p></figcaption></figure>
+<figure><img src="/bircumle/img/g7.webp" width="800" height="500" loading="lazy" alt=""><figcaption><b data-en="Day 42">42. gün</b><h3 data-en="Sixteen milliseconds">On altı milisaniye</h3><p data-en="It froze on the phone. Something has to go.">Telefonda dondu. Bir şeyden vazgeçmek lazım.</p></figcaption></figure>
+<figure><img src="/bircumle/img/g8.webp" width="800" height="500" loading="lazy" alt=""><figcaption><b data-en="Day 50">50. gün</b><h3 data-en="The old me">Eski ben</h3><p data-en="The power is out. Had you saved?">Elektrik gitti. Kaydetmiş miydin?</p></figcaption></figure>
+</div></section>
+
+<section class="mahalle"><img class="gen" src="/bircumle/img/mahalle.webp" width="2000" height="860" loading="lazy" alt="Mahallede akşamüstü" data-alt="Late afternoon in the neighbourhood">
+<div class="ic"><h2 data-en="When you get stuck, go outside">Takılınca sokağa çık</h2><p class="bas" data-en="Ideas don’t come from the screen. Walk around the neighbourhood, take the metro to Kızılay, talk to the bookseller, listen to the fountain.">Fikir ekrandan çıkmıyor. Mahallede dolaş, metroyla Kızılay’a in, sahafla konuş, havuzun sesini dinle.</p>
+<div class="dortlu"><img src="/bircumle/img/plak.webp" width="900" height="600" loading="lazy" alt="Cızırtı Plak’ın önü" data-alt="Outside the record shop"><img src="/bircumle/img/metro.webp" width="900" height="600" loading="lazy" alt="Metro peronu" data-alt="The metro platform"><img src="/bircumle/img/sahaf2.webp" width="900" height="600" loading="lazy" alt="Sahafın tezgâhı" data-alt="The bookstall"></div></div></section>
+
+<section class="eller"><div class="ic"><h2 data-en="Your hands stay busy">Elin boş durmuyor</h2>
+<div class="mozaik">
+<figure class="b"><img src="/bircumle/img/e_cay.webp" width="1200" height="675" loading="lazy" alt=""><figcaption data-en="Carry the tea. Don’t spill it.">Çayı götür, ama dökme.</figcaption></figure>
+<figure><img src="/bircumle/img/e_kitap.webp" width="900" height="675" loading="lazy" alt=""><figcaption data-en="Flip the pile, biggest at the bottom.">Yığını çevir, büyük alta gelsin.</figcaption></figure>
+<figure><img src="/bircumle/img/e_kablo.webp" width="900" height="675" loading="lazy" alt=""><figcaption data-en="Bring the lights back.">Işıkları geri getir.</figcaption></figure>
+<figure><img src="/bircumle/img/e_muzik.webp" width="900" height="675" loading="lazy" alt=""><figcaption data-en="Make music from street sounds.">Sokağın seslerinden müzik yap.</figcaption></figure>
+<figure><img src="/bircumle/img/e_kedi.webp" width="900" height="675" loading="lazy" alt=""><figcaption data-en="Teach Dobby to walk.">Dobby’ye yürümeyi öğret.</figcaption></figure>
+</div></div></section>
+
+<section class="son"><div class="ic"><h2 data-en="Good to know">Bilmen gerekenler</h2>
+<ul><li data-en="This is a story game, not a course.">Bu bir hikâye oyunu, ders değil.</li><li data-en="The AI is a character in the story. There is no live AI in the game, and nothing you write leaves your phone.">Yapay zekâ hikâyedeki bir karakter. Oyunda canlı yapay zekâ yok, yazdıkların telefonundan çıkmaz.</li><li data-en="Voiced in Turkish and English.">Türkçe ve İngilizce seslendirme.</li><li data-en="No ads, no account, no subscription.">Reklam, hesap ve abonelik yok.</li><li data-en="Designed for iPhone and Android.">iPhone ve Android için tasarlandı.</li></ul>
+<p><small data-en="Contains in-app purchases">Oyun içi satın alma içerir</small></p></div></section>
 </main>
-<footer><div class="w"><span>© 2026 Karanfeel Labs</span><a href="/bircumle/gizlilik/" data-en="Privacy">Gizlilik</a><a href="/bircumle/kosullar/" data-en="Terms">Koşullar</a><a href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a></div></footer>
+<footer><div class="ic"><span>© 2026 Karanfeel Labs</span><a href="/bircumle/gizlilik/" data-en="Privacy">Gizlilik</a><a href="/bircumle/kosullar/" data-en="Terms">Koşullar</a><a href="mailto:privacy@karanfeel.com">privacy@karanfeel.com</a></div></footer>
 <script>
 let dil=(new URLSearchParams(location.search).get('lang')||navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en';
-const y=document.querySelectorAll('[data-en]'),r=document.querySelectorAll('[data-alt]'),d=document.getElementById('dil');y.forEach(e=>e.dataset.tr=e.textContent);r.forEach(e=>e.dataset.alttr=e.alt);
-function yaz(){document.documentElement.lang=dil;y.forEach(e=>e.textContent=e.dataset[dil]);r.forEach(e=>e.alt=dil==='tr'?e.dataset.alttr:e.dataset.alt);d.textContent=dil==='tr'?'English':'Türkçe';document.title=dil==='tr'?'Bir Cümle: Yapay Zeka Hikayesi':'One Prompt: AI Game Story';document.querySelectorAll('footer a[href^="/bircumle/"]').forEach(a=>a.hash=dil==='en'?'en':'')}
-d.onclick=()=>{dil=dil==='tr'?'en':'tr';yaz()};yaz();
+const $=(s,k=document)=>[...k.querySelectorAll(s)],y=$('[data-en]'),r=$('[data-alt]'),l=$('[data-lab]'),d=document.getElementById('dil'),yz=document.getElementById('yazi'),az=matchMedia('(prefers-reduced-motion: reduce)').matches;
+y.forEach(e=>e.dataset.tr=e.textContent);r.forEach(e=>e.dataset.alttr=e.alt);l.forEach(e=>e.dataset.labtr=e.getAttribute('aria-label'));
+let tur=0;function daktilo(){const s=dil==='tr'?'Bir oyun yapalım.':'Let’s make a game.',n=++tur;if(az){yz.textContent=s;return}let i=0;yz.textContent='';(function t(){if(n!==tur)return;yz.textContent=s.slice(0,++i);if(i<s.length)setTimeout(t,s[i-1]===' '?150:60+Math.random()*70)})()}
+function yaz(){const tr=dil==='tr';document.documentElement.lang=dil;y.forEach(e=>e.textContent=e.dataset[dil]);r.forEach(e=>e.alt=tr?e.dataset.alttr:e.dataset.alt);l.forEach(e=>e.setAttribute('aria-label',tr?e.dataset.labtr:e.dataset.lab));d.textContent=tr?'English':'Türkçe';document.title=tr?'Bir Cümle: Yapay Zeka Hikayesi':'One Prompt: AI Game Story';$('footer a[href^="/bircumle/"]').forEach(a=>a.hash=tr?'':'en');daktilo()}
+d.onclick=()=>{dil=dil==='tr'?'en':'tr';yaz()};
+const dn=document.getElementById('dunya');$('.cumleler button').forEach(b=>b.onclick=()=>{dn.dataset.d=b.dataset.k;$('.cumleler button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('.ekran img').forEach(i=>i.classList.toggle('acik',i.dataset.k===b.dataset.k))});
+yaz();
 </script>
 </body>
 </html>

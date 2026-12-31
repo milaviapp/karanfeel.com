@@ -23,7 +23,7 @@ footer{background:var(--koyu);color:#efeade;font-size:16px;padding:34px 0 40px}f
 .cerceve{padding:8px}.cerceve>div{position:relative}.veli .cerceve{padding:0}.fosfor{position:absolute;background:var(--sari);opacity:.55;mix-blend-mode:multiply;transform:rotate(-.6deg);border-radius:3px 9px 4px 10px}.halka{position:absolute;overflow:visible;pointer-events:none}.halka path{fill:none;stroke:var(--kirmizi);stroke-width:5;stroke-linecap:round;vector-effect:non-scaling-stroke}
 .ok{width:clamp(34px,3.6vw,52px);fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;align-self:center;flex:none}
 figcaption{font-weight:700;font-size:clamp(20px,1.9vw,25px);line-height:1.2;margin-top:14px;text-wrap:balance}
-.uclu,.akis,.ikili{display:flex;gap:clamp(8px,1.2vw,18px);align-items:flex-start;margin-top:36px}.uclu figure,.akis figure,.ikili figure{flex:1 1 0;min-width:0}
+.ek{margin-top:4px}.uclu,.akis,.ikili{display:flex;gap:clamp(8px,1.2vw,18px);align-items:flex-start;margin-top:36px}.uclu figure,.akis figure,.ikili figure{flex:1 1 0;min-width:0}
 .sayilar{background:var(--sari)}.sayilar .ic{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,72px);align-items:center}.sayilar h2{font-size:clamp(68px,9.4vw,128px);line-height:.95;letter-spacing:-.04em}.soru{font-weight:700;font-size:clamp(22px,2.4vw,30px);line-height:1.25;margin-top:12px}.not{margin-top:14px}
 .yanlis{background:var(--mavi);color:var(--kagit)}.yanlis .son figcaption{color:var(--sari)}
 .ikili{gap:clamp(18px,2.6vw,36px)}
